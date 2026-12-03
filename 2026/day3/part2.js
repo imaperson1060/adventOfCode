@@ -25,7 +25,7 @@ while (trees.length) {
 		if (
 			trees.find(tree => tree.i == i + distanceX && tree.j == j - distanceY) && // C
 			trees.find(tree => tree.i == i + distanceX + distanceY && tree.j == j - distanceY + distanceX) // D (relative to C)
-		) squares++; // holy crap i can't believe this worked?? super slow though lol
+		) squares++; // holy crap i can't believe this worked?? super slow though lol - also this was first try and i didn't even need to log anything
 	});
 }
 console.log(squares);
